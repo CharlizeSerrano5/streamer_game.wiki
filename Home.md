@@ -1,1 +1,1 @@
-We got links for now
+We got links for now (see left)
