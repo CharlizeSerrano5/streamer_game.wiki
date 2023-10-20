@@ -1,1 +1,1 @@
-Welcome to the streamer_game wiki!
+We got links for now
